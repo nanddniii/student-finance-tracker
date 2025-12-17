@@ -1,0 +1,204 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY BACKGROUND ===== */
+body {
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    background: 
+        linear-gradient(rgba(15, 20, 35, 0.7), rgba(15, 20, 35, 0.7)),
+        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900"><defs><linearGradient id="coin" x1="0%25" y1="0%25" x2="100%25" y2="100%25"><stop offset="0%25" style="stop-color:%23FFD700;stop-opacity:1"/><stop offset="100%25" style="stop-color:%23FFA500;stop-opacity:1"/></linearGradient><linearGradient id="piggy" x1="0%25" y1="0%25" x2="100%25" y2="100%25"><stop offset="0%25" style="stop-color:%23FF6B9D;stop-opacity:1"/><stop offset="100%25" style="stop-color:%23E84855;stop-opacity:1"/></linearGradient><linearGradient id="book" x1="0%25" y1="0%25" x2="100%25" y2="100%25"><stop offset="0%25" style="stop-color:%234ECDC4;stop-opacity:1"/><stop offset="100%25" style="stop-color:%2345B7AA;stop-opacity:1"/></linearGradient><linearGradient id="wallet" x1="0%25" y1="0%25" x2="100%25" y2="100%25"><stop offset="0%25" style="stop-color:%236C63FF;stop-opacity:1"/><stop offset="100%25" style="stop-color:%238B5CF6;stop-opacity:1"/></linearGradient><linearGradient id="shirt" x1="0%25" y1="0%25" x2="100%25" y2="100%25"><stop offset="0%25" style="stop-color:%234A90E2;stop-opacity:1"/><stop offset="100%25" style="stop-color:%232E5C8A;stop-opacity:1"/></linearGradient></defs><g opacity="0.75"><circle cx="900" cy="180" r="35" fill="%23D4A373" opacity="0.9"/><path d="M 880 180 Q 880 160 900 160 Q 920 160 920 180" fill="%23D4A373"/><rect x="870" y="220" width="60" height="80" fill="url(%23shirt)" rx="8" opacity="0.9"/><rect x="850" y="280" width="100" height="60" fill="%23C4B5A0" opacity="0.8"/><circle cx="870" cy="295" r="6" fill="%23333"/><circle cx="930" cy="295" r="6" fill="%23333"/><line x1="920" y1="215" x2="930" y2="180" stroke="%23D4A373" stroke-width="5"/><line x1="880" y1="215" x2="870" y2="180" stroke="%23D4A373" stroke-width="5"/><path d="M 850 295 L 840 350 L 835 380" stroke="%23C4B5A0" stroke-width="6" stroke-linecap="round" opacity="0.8"/><path d="M 950 295 L 960 350 L 965 380" stroke="%23C4B5A0" stroke-width="6" stroke-linecap="round" opacity="0.8"/><path d="M 840 380 L 835 420" stroke="%23333" stroke-width="4"/><path d="M 965 380 L 970 420" stroke="%23333" stroke-width="4"/><circle cx="150" cy="150" r="50" fill="url(%23piggy)"/><ellipse cx="150" cy="140" rx="35" ry="40"/><circle cx="140" cy="130" r="8" fill="%23333"/><rect x="165" y="160" width="8" height="25" fill="%23666" rx="2"/><rect x="145" y="175" width="8" height="20" fill="%23666" rx="2"/><rect x="155" y="175" width="8" height="20" fill="%23666" rx="2"/><circle cx="100" cy="300" r="30" fill="url(%23coin)"/><text x="90" y="310" font-size="40" fill="%23666">$</text><circle cx="200" cy="320" r="25" fill="url(%23coin)"/><text x="192" y="328" font-size="32" fill="%23666">$</text><circle cx="1050" cy="250" r="45" fill="url(%23book)" opacity="0.8"/><rect x="1020" y="220" width="60" height="70" fill="%234ECDC4" rx="3" opacity="0.7"/><line x1="1025" y1="235" x2="1075" y2="235" stroke="%23fff" stroke-width="2" opacity="0.5"/><line x1="1025" y1="250" x2="1070" y2="250" stroke="%23fff" stroke-width="2" opacity="0.5"/><line x1="1025" y1="265" x2="1065" y2="265" stroke="%23fff" stroke-width="2" opacity="0.5"/><rect x="400" y="250" width="100" height="60" fill="url(%23wallet)" rx="5" opacity="0.8"/><rect x="405" y="260" width="90" height="8" fill="%23333" opacity="0.3"/><circle cx="450" cy="290" r="8" fill="%23FFD700"/><path d="M 300 600 L 350 500 L 400 520 L 450 400 L 500 450 L 550 350 L 600 400" stroke="%234ECDC4" stroke-width="4" fill="none" opacity="0.8" stroke-linecap="round"/><circle cx="300" cy="600" r="5" fill="%234ECDC4"/><circle cx="350" cy="500" r="5" fill="%234ECDC4"/><circle cx="400" cy="520" r="5" fill="%234ECDC4"/><circle cx="450" cy="400" r="5" fill="%234ECDC4"/><circle cx="500" cy="450" r="5" fill="%234ECDC4"/><circle cx="550" cy="350" r="5" fill="%234ECDC4"/><circle cx="600" cy="400" r="5" fill="%234ECDC4"/><text x="150" y="800" font-size="24" font-weight="bold" fill="%234ECDC4" opacity="0.4">Student Budget Tracker</text><text x="1050" y="800" font-size="20" fill="%23FFD700" opacity="0.4">Manage Money Smart</text><rect x="80" y="450" width="80" height="150" fill="%23FF6B9D" opacity="0.6" rx="5"/><text x="90" y="540" font-size="14" fill="white" font-weight="bold">Savings</text><rect x="200" y="380" width="80" height="220" fill="%234ECDC4" opacity="0.6" rx="5"/><text x="205" y="500" font-size="14" fill="white" font-weight="bold">Budget</text><rect x="320" y="520" width="80" height="80" fill="%236C63FF" opacity="0.6" rx="5"/><text x="330" y="565" font-size="12" fill="white" font-weight="bold">Expense</text></g></svg>') center/cover fixed;
+    background-size: cover;
+    background-attachment: fixed;
+    color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== BACKGROUND ANIMATION ===== */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== MAIN CARD ===== */
+.container {
+    background: #2d2d2d;
+    width: 420px;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.5);
+    text-align: center;
+    backdrop-filter: blur(10px);
+    animation: slideUp 0.6s ease;
+    border: 1px solid #444;
+}
+
+/* ===== HEADINGS ===== */
+h2 {
+    color: #66b3ff;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* ===== SUB HEADINGS ===== */
+h3 {
+    color: #66b3ff;
+    margin: 15px 0;
+}
+
+/* ===== FORM INPUTS ===== */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #555;
+    font-size: 14px;
+    transition: 0.3s;
+    background: #3d3d3d;
+    color: #e0e0e0;
+}
+
+input::placeholder {
+    color: #999;
+}
+
+/* ===== INPUT FOCUS ===== */
+input:focus, select:focus {
+    border-color: #0066cc;
+    box-shadow: 0 0 8px rgba(0,102,204,0.4);
+    outline: none;
+}
+
+/* ===== BUTTON ===== */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #0066cc;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0052a3;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,102,204,0.5);
+}
+
+/* ===== HEADER ===== */
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ===== REGISTER LINK ===== */
+.register-link {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.register-link a {
+    display: inline;
+    color: #66b3ff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* ===== LINKS ===== */
+a {
+    display: block;
+    margin-top: 15px;
+    color: #66b3ff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== TABLE ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #444;
+    table-layout: auto;
+}
+
+th {
+    background: #0066cc;
+    color: white;
+    padding: 14px;
+    text-align: left;
+    font-weight: 600;
+    border-bottom: 2px solid #0052a3;
+}
+
+td {
+    padding: 12px 14px;
+    font-size: 14px;
+    color: #e0e0e0;
+    border-bottom: 1px solid #444;
+}
+
+tr:nth-child(even) {
+    background-color: #3d3d3d;
+}
+
+tr:nth-child(odd) {
+    background-color: #2d2d2d;
+}
+
+tr:hover {
+    background-color: #444;
+}
+
+/* ===== HIGHLIGHT AMOUNT COLUMN ===== */
+td:nth-child(2) {
+    color: #e63946;
+    font-weight: bold;
+}
+
+/* ===== TOTAL EXPENSE ===== */
+.total {
+    margin: 15px 0;
+    font-size: 18px;
+    color: #66b3ff;
+    font-weight: bold;
+}
+
+/* ===== CANVAS (CHARTS) ===== */
+canvas {
+    margin-top: 20px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+    .container {
+        width: 92%;
+    }
+}
